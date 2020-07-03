@@ -82,10 +82,8 @@ button:setImage("pig.png")
 Sets what happens when you press down the button.  
 `button:setOnRelease(func)`  
 Sets what happens when you release the button.  By default, you have to click the button before you can release it. This prevents you from clicking outside the boundary of the button, drag into the button, release, and still trigger the release function.  
-use `button:setRequireSelfClick(false)` to disable this and allow the release to happen whether or not you originally pressed in the button. 
-`button:setOnEnter(func)`  
-Sets what happens when your cursor enters the button boundary
-`button:setOnExit(func)`  
-Sets what happens when your cursor exits the button boundary
+Use `button:setRequireSelfClick(false)` to disable this and allow the release to happen whether or not you originally pressed in the button. 
+`button:setOnEnter(func)` Sets what happens when your cursor enters the button boundary  
+`button:setOnExit(func)` Sets what happens when your cursor exits the button boundary  
   
 By default, buttons aren't selectable.  Think of the previous/next buttons on your favorite music player.  When you click them, they don't change.  They just trigger.  By contrast, a selectable button is like the play/pause button.  You click it, and it toggles back and forth from the play button to the pause button.  To make your button do this, put `button:toggle()` into your trigger function.
