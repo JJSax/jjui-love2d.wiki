@@ -33,6 +33,15 @@ The rest will end with the same variable, only with camel case applied.  For the
 To set these variable, all you need is to call it using the set functions.
 ```lua
 button:setImage(image, {"image", "hoverImage"})  
-button:
-button:
+button:hoverImage(image, {"image", "hoverImage"})  
+button:pressedImage(image, {"image", "hoverImage"})  
+button:selectedImage(image, {"image", "hoverImage"})  
+button:hoverSelectedImage(image, {"image", "hoverImage"})  
+button:pressedSelectedImage(image, {"image", "hoverImage"})  
+
+-- You don't need the second parameter if you are just setting the main variable.
+button:setImage(image)
+
+-- if you want to set all the variables of that type, second parameter can be true.
+button:setImage("pig.png")
 ```
