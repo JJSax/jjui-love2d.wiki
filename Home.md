@@ -1,40 +1,42 @@
 # Welcome to the jjui-love2d wiki!
 My goal for this library collection was to make things simple to use, but offer great flexibility with how it functions.  
 
-Example rectangle button code.
+Check out my other wiki pages to learn more about the individual modules.  This page is mostly going to work with the general use.
+
+### Example generalized calling
+First directly require the folder that init.lua is in. 
 ```lua
-button = require("ui/button")
+ui = require("ui") -- init.lua found withing the folder called "ui"
+```
+Inside init.lua groups all the constructors in all these libraries under one variable.
+Example constructors
+```lua
+rectangle = ui.newRectangleButton( 50, 50, 150, 100 )
+circle = ui.newCircleButton( 100, 50, 25 )
+dial = ui.newDial( 200, 50, 50 )
+ui.newArcButton( dial, 0, math.pi/2 )
+```
+
+### Example Sets
+```lua
 function love.load()
-    local pig = love.graphics.newImage("pig.png") -- to show you can pass image
-    rectangleButton = button.newRectangleButton(150, 100, 75, 50) -- New button.  x = 150, y = 100, width = 75, height = 50
-    rectangleButton:setImage(pig, {"image", "hoverImage", "pressedImage"}) -- Passing image
-    rectangleButton:setImage("assets/goat.png", {"selectedImage", "hoverSelectedImage", "pressedSelectedImage"}) -- Passing path to image is fine.
-    function rectangleButton:setOnEnter()
-        -- do stuff
-    end
-    function rectangleButton:onRelease() -- print when cursor enters button boundary.
-        print("Entering button!")
-    end
-    function rectangleButton:setOnEnter() -- print when released.
-        print("Triggered!")
-    end
+    mainMenu = ui.newSet()
+    pauseMenu = ui.newSet()
+    rectangleButton1 = ui.newRectangleButton(1, 1, 50, 50)
+    rectangleButton2 = ui.newRectangleButton(1, 1, 50, 50)
+    rectangleButton3 = ui.newRectangleButton(1, 1, 50, 50)
+    mainMenu:add(rectangleButton1, rectangleButton2, rectangleButton3)
+    pauseMenu:add(rectangleButton1) -- buttons can be added to multiple menus, if they are needed in multiple sets.
 end
 
 function love.update(dt)
-    rectangleButton:update(dt)
+    mainMenu:update(dt) -- notice you don't have to call update on all the buttons individually
+    pauseMenu:update(dt)
 end
 
 function love.draw()
-    rectangleButton:draw()
-end
-
-function love.mousepressed(x, y, button)
-    rectangleButton:mousepressed(x,y,button)
-end
-
-function love.mousereleased(x, y, button)
-    rectangleButton:mousereleased(x,y,button)
+    mainMenu:draw()
+    pauseMenu:draw()
 end
 ```
 
-Just like that, you have a functioning button! Easy enough, right?
