@@ -9,8 +9,15 @@ function love.load()
     rectangleButton = button.newRectangleButton(150, 100, 75, 50) -- New button.  x = 150, y = 100, width = 75, height = 50
     rectangleButton:setImage(pig, {"image", "hoverImage", "pressedImage"}) -- Passing image
     rectangleButton:setImage("assets/goat.png", {"selectedImage", "hoverSelectedImage", "pressedSelectedImage"}) -- Passing path to image is fine.
-    rectangleButton:setOnEnter(function() print("Entering button!") end) -- print when cursor enters button boundary.
-    rectangleButton:setOnRelease(function() print("Triggered!") end) -- print when released.
+    function rectangleButton:setOnEnter()
+        -- do stuff
+    end
+    function rectangleButton:onRelease() -- print when cursor enters button boundary.
+        print("Entering button!")
+    end
+    function rectangleButton:setOnEnter() -- print when released.
+        print("Triggered!")
+    end
 end
 
 function love.update(dt)
