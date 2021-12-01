@@ -1,10 +1,10 @@
 # What is it?
 This slider library can be used in a few ways.  It can be used as a progress bar of sorts, without any interaction needed.  But it is designed for so much more.  I want this library to be a very easy to use library for users.
 
-### Where to use it?
+## Where to use it?
 This is made for [LÖVE2D](https://love2d.org/).  It was designed in version 11.3 but will likely work in earlier versions too.
 
-### How to use it?
+## How to use it?
 This tutorial assumes basic knowledge of how to use LÖVE2D.  See [Getting Started](https://love2d.org/wiki/Getting_Started) for more information.
 
 
