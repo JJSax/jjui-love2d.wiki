@@ -78,7 +78,7 @@ You will want to pass in the sliders to the following LÖVE2D functions for full
 3. love.keypressed / love.keyreleased (If mouse functionality used)
 4. love.mousepressed / love.mousereleased (If keyboard functionality used)
 
-This may seem like a lot, and if so, look into my UiSet wiki page for details to help reduce the clutter.
+This may seem like a lot, and if so, look into my [uisets](https://github.com/JJSax/jjui-love2d/wiki/uisets) wiki page for details to help reduce the clutter.
 
 ## Available methods
 These are the functions that you will likely need.  There are more exposed functions that are mostly meant for internal use.  
