@@ -145,6 +145,9 @@ button:onHoldPress() -- What happens when button is held down.
 button:hover() -- What happens when you hover over the button.
 button:onEnter() -- What happens when your cursor enters the button bounds.
 button:onExit() -- What happens when your cursor exits the button bounds.
+button:onholdStart() -- The first callback once you hold down a button.
+button:onHold() -- The callback that happens every frame while holding.
+button:onHoldStop() -- The callback that happens when you stop holding.
 ```
 
 
