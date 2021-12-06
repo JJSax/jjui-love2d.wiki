@@ -26,3 +26,8 @@ end
 ```
 
 If you don't have any element that uses a love method (i.e. love.update / love.draw) you don't need to call that uiset element.
+
+```lua 
+-- To remove an object from the uiset
+uiset:remove(object) 
+```
